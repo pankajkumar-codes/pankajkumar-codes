@@ -54,18 +54,14 @@
 | Project | What it is | Tech | Stars | Watchers | Updated |
 | --- | --- | --- | --- | --- | --- |
 | [**api-test-pilot**](https://github.com/pankajkumar-codes/api-test-pilot) | Agent Skill that plans, generates and runs API tests (functional, security, load, chaos) for REST and GraphQL. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![agent-skills](https://img.shields.io/badge/agent--skills-37474F?style=flat-square) ![api-testing](https://img.shields.io/badge/api--testing-37474F?style=flat-square) ![claude](https://img.shields.io/badge/claude-37474F?style=flat-square) ![claude-code](https://img.shields.io/badge/claude--code-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/api-test-pilot?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/api-test-pilot?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 30 Nov 2026 |
-| [**india-civ**](https://github.com/pankajkumar-codes/india-civ) | An original Civilization-style hex map of India: terrain, cities, economy, empires and culture | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/india-civ?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/india-civ?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 30 Nov 2026 |
+| [**india-civ**](https://github.com/pankajkumar-codes/india-civ) | An original Civilization-style hex map of India: terrain, cities, economy, empires and culture | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/india-civ?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/india-civ?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 01 Dec 2026 |
 <!--PROJECTS:END-->
 
 ## Recent activity
 
 <!--ACTIVITY:START-->
-- Opened 1 pull request in [india-civ](https://github.com/pankajkumar-codes/india-civ) &nbsp;·&nbsp; <sub>30 Nov 2026</sub>
-- Opened 4 pull requests in [india-civ](https://github.com/pankajkumar-codes/india-civ) &nbsp;·&nbsp; <sub>29 Nov 2026</sub>
-- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>29 Nov 2026</sub>
-- Pushed code to [api-test-pilot](https://github.com/pankajkumar-codes/api-test-pilot) &nbsp;·&nbsp; <sub>29 Nov 2026</sub>
-- Opened 3 pull requests in [api-test-pilot](https://github.com/pankajkumar-codes/api-test-pilot) &nbsp;·&nbsp; <sub>29 Nov 2026</sub>
-- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>28 Nov 2026</sub>
+- Pushed code to [india-civ](https://github.com/pankajkumar-codes/india-civ) &nbsp;·&nbsp; <sub>01 Dec 2026</sub>
+- Opened 9 pull requests in [india-civ](https://github.com/pankajkumar-codes/india-civ) &nbsp;·&nbsp; <sub>01 Dec 2026</sub>
 <!--ACTIVITY:END-->
 
 ## Experience
