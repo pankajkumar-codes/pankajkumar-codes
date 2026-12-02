@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Animated intro: Pankaj Kumar, Senior Software Engineer with 10+ years in backend, cloud and data engineering, ex-Amazon and Micro Focus](https://readme-typing-svg.demolab.com?font=Georgia&size=26&duration=2500&pause=1000&color=37BCF6&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Pankaj+Kumar;Senior+Software+Engineer+%7C+10%2B+years;Backend%2C+cloud+and+data+pipelines+on+AWS;Ex-Amazon+(India+%2B+USA)+%7C+Ex-Micro+Focus;Agentic+AI+%7C+Quality-minded+engineering)](https://github.com/pankajkumar-codes)
+[![Animated intro: Pankaj Kumar, Senior Software Engineer with 10+ years in backend, cloud and data engineering, ex-Amazon and Micro Focus](https://readme-typing-svg.demolab.com?font=Georgia&size=26&duration=2500&pause=1000&color=37BCF6&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Pankaj+Kumar;Senior+Software+Engineer+%7C+10%2B+years;Backend%2C+cloud+and+data+pipelines+on+AWS;Ex-Amazon+(India+%2B+USA)+%7C+Ex-Micro+Focus;Agentic+AI+%7C+Distributed+systems)](https://github.com/pankajkumar-codes)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pankajkumar--codes-0A66C2?style=flat-square)](https://www.linkedin.com/in/pankajkumar-codes/)
 [![GitHub](https://img.shields.io/badge/GitHub-pankajkumar--codes-181717?style=flat-square&logo=github)](https://github.com/pankajkumar-codes)
@@ -12,7 +12,7 @@
 
 ## About me
 
-- 🧑‍💻 **Senior Software Engineer and technical lead** with 10+ years building high-throughput backend services, distributed data pipelines and cloud-native platforms. 6 years at **Amazon** (Bengaluru and Seattle) and 4.5 years at **Micro Focus**, starting in test engineering.
+- 🧑‍💻 **Senior Software Engineer and technical lead** with 10+ years building high-throughput backend services, distributed data pipelines and cloud-native platforms. 6 years at **Amazon** (Bengaluru and Seattle) and 4.5 years at **Micro Focus** (2015 to 2020, including a Quess contract role), starting in test engineering.
 - ☁️ **Java (Spring Boot), C#/.NET and SQL.** I design REST and GraphQL APIs and event-driven microservices on **AWS** (Fargate, Lambda, Step Functions, SQS/SNS, Kinesis).
 - 🔁 **Legacy-to-cloud modernization** and **CDC/ETL pipelines** with Aurora PostgreSQL, OpenSearch, Apache Spark and Kinesis, tuned for sub-second latency.
 - 🤖 **Agentic AI and LLM workflows** with AWS Bedrock, Google ADK and Amazon Q Developer, including AI-assisted code review and test generation.
@@ -138,7 +138,6 @@
 **AI**&nbsp;
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square)
 ![Google ADK](https://img.shields.io/badge/Google_ADK-7C3AED?style=flat-square)
-![Bedrock](https://img.shields.io/badge/AWS_Bedrock-7C3AED?style=flat-square)
 ![Amazon Q Developer](https://img.shields.io/badge/Amazon_Q_Developer-7C3AED?style=flat-square)
 ![Multi-agent systems](https://img.shields.io/badge/Multi--agent_systems-7C3AED?style=flat-square)
 ![MCP servers](https://img.shields.io/badge/MCP_servers-7C3AED?style=flat-square)
