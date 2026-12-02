@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Animated intro: Pankaj Kumar, SDET with 10+ years in quality engineering, ex-Amazon and Micro Focus](https://readme-typing-svg.demolab.com?font=Georgia&size=26&duration=2500&pause=1000&color=37BCF6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Pankaj+Kumar;SDET+with+10%2B+years+in+Quality+Engineering;Ex-Amazon+(India+%2B+USA)+%7C+Ex-Micro+Focus;GenAI+validation+%7C+Agentic+AI+%7C+Test+automation)](https://github.com/pankajkumar-codes)
+[![Animated intro: Pankaj Kumar, Senior Software Engineer with 10+ years in backend, cloud and data engineering, ex-Amazon and Micro Focus](https://readme-typing-svg.demolab.com?font=Georgia&size=26&duration=2500&pause=1000&color=37BCF6&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Pankaj+Kumar;Senior+Software+Engineer+%7C+10%2B+years;Backend%2C+cloud+and+data+pipelines+on+AWS;Ex-Amazon+(India+%2B+USA)+%7C+Ex-Micro+Focus;Agentic+AI+%7C+Quality-minded+engineering)](https://github.com/pankajkumar-codes)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pankajkumar--codes-0A66C2?style=flat-square)](https://www.linkedin.com/in/pankajkumar-codes/)
 [![GitHub](https://img.shields.io/badge/GitHub-pankajkumar--codes-181717?style=flat-square&logo=github)](https://github.com/pankajkumar-codes)
@@ -12,11 +12,12 @@
 
 ## About me
 
-- 🧪 **Software Development Engineer in Test** with 10+ years of experience: 6 years at **Amazon** (Bengaluru, Bellevue, Seattle) and 4.5 years at **Micro Focus**.
-- 🛠️ I build **automation frameworks** in Java and Python for API, web and mobile (Android/iOS), and run **performance and resiliency testing** of AWS microservices.
-- 🤖 At Amazon I led **GenAI/LLM validation** on AWS Bedrock, moved backend pipelines to **full continuous deployment** with automated quality gates, and was technical lead and mentor for a 15-person QA org.
+- 🧑‍💻 **Senior Software Engineer and technical lead** with 10+ years building high-throughput backend services, distributed data pipelines and cloud-native platforms. 6 years at **Amazon** (Bengaluru and Seattle) and 4.5 years at **Micro Focus**, starting in test engineering.
+- ☁️ **Java (Spring Boot), C#/.NET and SQL.** I design REST and GraphQL APIs and event-driven microservices on **AWS** (Fargate, Lambda, Step Functions, SQS/SNS, Kinesis).
+- 🔁 **Legacy-to-cloud modernization** and **CDC/ETL pipelines** with Aurora PostgreSQL, OpenSearch, Apache Spark and Kinesis, tuned for sub-second latency.
+- 🤖 **Agentic AI and LLM workflows** with AWS Bedrock, Google ADK and Amazon Q Developer, including AI-assisted code review and test generation.
 - 🔭 **Building now:** multi-agent AI systems ([startup-swarm](https://github.com/pankajkumar-codes/startup-swarm)), AI-assisted API testing ([api-test-pilot-skill](https://github.com/pankajkumar-codes/api-test-pilot-skill)) and a multi-tenant SaaS on AWS ([distributor-saas](https://github.com/pankajkumar-codes/distributor-saas)).
-- 🎯 **Looking for:** Senior / Staff SDET, quality engineering lead and AI/GenAI quality roles.
+- 🎯 **Looking for:** Senior / Lead Software Engineer roles (backend, cloud, data) and SDET / quality engineering leadership roles.
 - 🎓 **Education:** B.Tech in Computer Science, Punjab Technical University (2011 to 2015).
 - 📍 **Based in:** Bengaluru, India (IST, UTC+5:30). Reach me on [LinkedIn](https://www.linkedin.com/in/pankajkumar-codes/).
 
@@ -24,11 +25,12 @@
 
 | Result | How |
 | --- | --- |
-| **Zero Sev-1/Sev-2 leakage** | into production for Tier-1 services, through automated quality gates and standard bug triage |
-| **16+ hours saved per release** | by a GenAI validation suite (AWS Bedrock + Python) that checks LLM-generated content |
-| **75% less manual testing** | after scaling an internal automation framework across the organization |
-| **5M+ queued messages** | simulated in stress tests to set CPU targets and dead-letter-queue policies |
-| **90% coverage gate** | enforced in CI with SonarQube, blocking builds that fall below it |
+| **24 to 48 hour batch lag removed** | by migrating retail payables workflows from legacy integrations to a cloud-native REST microservices platform with real-time processing |
+| **Under 700 ms end to end** | for a change-data-capture pipeline streaming Aurora PostgreSQL to OpenSearch (DMS, Kinesis, Lambda indexers), with no read locks on the primary database |
+| **p90 latency under 2.5 s** | after adding an in-memory plus DynamoDB caching layer that removed redundant calls to 8+ upstream services |
+| **p90 under 1.0 s** | for a GraphQL data platform on AppSync and Aurora Serverless, with multi-tenant data isolation |
+| **90%+ less on-call toil, 40+ engineering hours a month** | from a record-level replay and backfill engine on DynamoDB and AWS Glue |
+| **20% faster engineering velocity** | from agentic AI workflows (Bedrock, Amazon Q Developer) for sprint automation, AI-assisted code review and test generation |
 
 ## Projects
 
@@ -71,11 +73,10 @@
 
 | Period | Role | Company | What I owned |
 | --- | --- | --- | --- |
-| Jul 2024 to Jan 2026 | QA Engineer II (L5), Quality Architecture and GenAI Validation Lead | Amazon, Seattle | GenAI validation suite on Bedrock, health-monitoring dashboard, quality governance, mobile automation, 15-person QA org |
-| Apr 2023 to Jul 2024 | QA Engineer II (L5), Automation Platform and Performance Lead | Amazon, Bellevue | Full continuous deployment, 90% coverage gates, API Gateway and Lambda performance testing, stress tests |
-| Jan 2020 to Apr 2023 | QA Engineer I to II (promoted 2022), Automation Framework and Quality Lead | Amazon, Bengaluru | internal automation platform, 14+ data feeds, test data tooling, mentoring the first 3 junior SDETs |
-| Aug 2017 to Jan 2020 | Systems / Software Engineer I | Micro Focus, Bengaluru | Quality dashboards, security validation for IAM (OIDC/SAML/OAuth), bug life cycle ownership |
-| Sep 2015 to Aug 2017 | Trainee Testing Engineer | Quess Corp (client: Micro Focus), Bengaluru | Hybrid automation framework in Java, C# and Selenium, Jenkins quality gates, Rest-Assured API tests |
+| Apr 2023 to Jan 2026 | Senior Software Engineer | Amazon, Seattle | Technical design and architecture reviews for an invoicing platform on Fargate; legacy-to-cloud migration of payables workflows; CDC pipeline from Aurora PostgreSQL to OpenSearch; multi-tenant caching and zero-trust security; full continuous deployment with performance canary gates and 90% SonarQube coverage gates; agentic AI workflows; mentoring engineers |
+| Jan 2020 to Apr 2023 | Software Engineer (Quality) | Amazon, Bengaluru | Spark and Scala ETL integration platform, Spring Boot microservices on Fargate, event-driven ingestion with Step Functions, Lambda, SQS, SNS and Kafka, a GraphQL data platform on AppSync, a replay and backfill engine, infrastructure as code with CDK |
+| Aug 2017 to Jan 2020 | Systems / Software Engineer I | Micro Focus, Bengaluru | Java and Tomcat file-handling and protocol connectors (NCP, CIFS/SMB, NTFS), Spring Boot and React file-browsing application, just-in-time synchronization, Memcached clustering, Lucene and PostgreSQL search indexing, SUSE Linux modernization |
+| Sep 2015 to Aug 2017 | Trainee Testing Engineer | Quess Corp (client: Micro Focus), Bengaluru | C#/.NET and Java test automation (Selenium, Rest Assured, Jenkins), stress and concurrency testing, 80% less manual regression effort; moved into full-time systems engineering |
 
 </details>
 
@@ -84,49 +85,63 @@
 **Languages**&nbsp;
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![SQL / T-SQL](https://img.shields.io/badge/SQL_·_T--SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**Test automation**&nbsp;
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
-![Rest Assured](https://img.shields.io/badge/Rest_Assured-109D58?style=flat-square)
-![TestNG](https://img.shields.io/badge/TestNG-DC382D?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=black)
-
-**Performance**&nbsp;
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
-![Load, stress, breakpoint](https://img.shields.io/badge/Load_·_Stress_·_Breakpoint-555555?style=flat-square)
-![p95/p99 SLA validation](https://img.shields.io/badge/p95%2Fp99_SLA_validation-555555?style=flat-square)
+**Frameworks and APIs**&nbsp;
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_·_ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![REST](https://img.shields.io/badge/REST-555555?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL_·_AppSync-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
 
 **AWS**&nbsp;
+![Fargate / ECS](https://img.shields.io/badge/Fargate_·_ECS-FF9900?style=flat-square)
 ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square)
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=flat-square)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-FF9900?style=flat-square)
-![SQS / SNS](https://img.shields.io/badge/SQS_·_SNS-FF9900?style=flat-square)
 ![Step Functions](https://img.shields.io/badge/Step_Functions-FF9900?style=flat-square)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=flat-square)
+![SQS / SNS](https://img.shields.io/badge/SQS_·_SNS-FF9900?style=flat-square)
+![S3](https://img.shields.io/badge/S3-FF9900?style=flat-square)
+![CDK](https://img.shields.io/badge/CDK-FF9900?style=flat-square)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square)
 ![Bedrock](https://img.shields.io/badge/Bedrock-FF9900?style=flat-square)
 
-**CI/CD**&nbsp;
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+**Data and streaming**&nbsp;
+![Aurora PostgreSQL](https://img.shields.io/badge/Aurora_PostgreSQL-336791?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square)
+![Athena](https://img.shields.io/badge/Athena-8C4FFF?style=flat-square)
+![Memcached](https://img.shields.io/badge/Memcached-555555?style=flat-square)
+![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Kinesis](https://img.shields.io/badge/Kinesis-FF9900?style=flat-square)
+![AWS Glue and DMS](https://img.shields.io/badge/Glue_·_DMS-FF9900?style=flat-square)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Lucene](https://img.shields.io/badge/Lucene-555555?style=flat-square)
+
+**CI/CD and quality**&nbsp;
 ![CodePipeline](https://img.shields.io/badge/CodePipeline-FF9900?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Rest Assured](https://img.shields.io/badge/Rest_Assured-109D58?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 **AI**&nbsp;
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square)
-![Multi-agent systems](https://img.shields.io/badge/Multi--agent_systems-7C3AED?style=flat-square)
-![Bedrock AgentCore](https://img.shields.io/badge/Bedrock_AgentCore-7C3AED?style=flat-square)
-![MCP servers](https://img.shields.io/badge/MCP_servers-7C3AED?style=flat-square)
 ![Google ADK](https://img.shields.io/badge/Google_ADK-7C3AED?style=flat-square)
+![Bedrock](https://img.shields.io/badge/AWS_Bedrock-7C3AED?style=flat-square)
+![Amazon Q Developer](https://img.shields.io/badge/Amazon_Q_Developer-7C3AED?style=flat-square)
+![Multi-agent systems](https://img.shields.io/badge/Multi--agent_systems-7C3AED?style=flat-square)
+![MCP servers](https://img.shields.io/badge/MCP_servers-7C3AED?style=flat-square)
 
 ## GitHub stats
 
@@ -141,9 +156,10 @@
 
 ## Certifications and recognition
 
-- **Agentic AI**: Building Agents with Google ADK · Data-First AI Agents · Agentic AI for Developers (LinkedIn Learning)
-- **Generative AI**: Prompt Engineering with Amazon Q Developer (Amazon)
-- **Leadership**: Making Great Hiring Decisions Plus (Amazon)
+- **Agentic AI Development**: Building Agents with Google ADK · Data-First AI Agents (LinkedIn Learning)
+- **Enterprise AI Engineering**: Agentic AI for Developers: Concepts and Applications for Enterprises (LinkedIn Learning)
+- **Generative AI and Prompting**: Prompt Engineering with Amazon Q Developer (Amazon)
+- **Engineering Leadership**: Making Great Hiring Decisions Plus (Amazon)
 - **Amazon High Flyer Award** (2022 Q4 and 2023 Q1) for automation design simplification
 - **IN RX Day 1 Champion** (2023) for Customer Obsession and Bias for Action
 
