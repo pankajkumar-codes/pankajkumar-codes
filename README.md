@@ -48,7 +48,7 @@
 
 | Project | What it is | Tech | Stars | Watchers | Updated |
 | --- | --- | --- | --- | --- | --- |
-| [**distributor-saas**](https://github.com/pankajkumar-codes/distributor-saas) | Multi-tenant GST invoicing and filing SaaS for Indian small businesses. Create invoices, upload purchases and marketplace reports, and prepare GSTR-1 and GSTR-3B from your own data. Python modular monolith on AWS Lambda (Mumbai), React web app. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![accounting](https://img.shields.io/badge/accounting-37474F?style=flat-square) ![aws-lambda](https://img.shields.io/badge/aws--lambda-37474F?style=flat-square) ![fintech](https://img.shields.io/badge/fintech-37474F?style=flat-square) ![gst](https://img.shields.io/badge/gst-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/distributor-saas?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/distributor-saas?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 07 Dec 2026 |
+| [**distributor-saas**](https://github.com/pankajkumar-codes/distributor-saas) | Multi-tenant GST invoicing and filing SaaS for Indian small businesses. Create invoices, upload purchases and marketplace reports, and prepare GSTR-1 and GSTR-3B from your own data. Python modular monolith on AWS Lambda (Mumbai), React web app. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![accounting](https://img.shields.io/badge/accounting-37474F?style=flat-square) ![aws-lambda](https://img.shields.io/badge/aws--lambda-37474F?style=flat-square) ![fintech](https://img.shields.io/badge/fintech-37474F?style=flat-square) ![gst](https://img.shields.io/badge/gst-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/distributor-saas?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/distributor-saas?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 08 Dec 2026 |
 | [**spring-boot-demo**](https://github.com/pankajkumar-codes/spring-boot-demo) | Spring Boot REST service with PostgreSQL, database timeouts and per-client rate limiting | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/spring-boot-demo?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/spring-boot-demo?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 14 Nov 2026 |
 
 ### More projects
@@ -63,10 +63,10 @@
 ## Recent activity
 
 <!--ACTIVITY:START-->
+- Opened 1 pull request in [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>08 Dec 2026</sub>
 - Pushed code to [holi-flow](https://github.com/pankajkumar-codes/holi-flow) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
-- Opened 11 pull requests in [holi-flow](https://github.com/pankajkumar-codes/holi-flow) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
-- Opened 2 pull requests in [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
-- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>06 Dec 2026</sub>
+- Opened 9 pull requests in [holi-flow](https://github.com/pankajkumar-codes/holi-flow) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
+- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
 <!--ACTIVITY:END-->
 
 ## Experience
