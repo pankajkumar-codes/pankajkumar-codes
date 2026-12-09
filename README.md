@@ -48,7 +48,7 @@
 
 | Project | What it is | Tech | Stars | Watchers | Updated |
 | --- | --- | --- | --- | --- | --- |
-| [**distributor-saas**](https://github.com/pankajkumar-codes/distributor-saas) | Multi-tenant GST invoicing and filing SaaS for Indian small businesses. Create invoices, upload purchases and marketplace reports, and prepare GSTR-1 and GSTR-3B from your own data. Python modular monolith on AWS Lambda (Mumbai), React web app. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![accounting](https://img.shields.io/badge/accounting-37474F?style=flat-square) ![aws-lambda](https://img.shields.io/badge/aws--lambda-37474F?style=flat-square) ![fintech](https://img.shields.io/badge/fintech-37474F?style=flat-square) ![gst](https://img.shields.io/badge/gst-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/distributor-saas?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/distributor-saas?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 08 Dec 2026 |
+| [**distributor-saas**](https://github.com/pankajkumar-codes/distributor-saas) | Multi-tenant GST invoicing and filing SaaS for Indian small businesses. Create invoices, upload purchases and marketplace reports, and prepare GSTR-1 and GSTR-3B from your own data. Python modular monolith on AWS Lambda (Mumbai), React web app. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![accounting](https://img.shields.io/badge/accounting-37474F?style=flat-square) ![aws-lambda](https://img.shields.io/badge/aws--lambda-37474F?style=flat-square) ![fintech](https://img.shields.io/badge/fintech-37474F?style=flat-square) ![gst](https://img.shields.io/badge/gst-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/distributor-saas?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/distributor-saas?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 09 Dec 2026 |
 | [**spring-boot-demo**](https://github.com/pankajkumar-codes/spring-boot-demo) | Spring Boot REST service with PostgreSQL, database timeouts and per-client rate limiting | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/spring-boot-demo?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/spring-boot-demo?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 14 Nov 2026 |
 
 ### More projects
@@ -56,17 +56,16 @@
 | Project | What it is | Tech | Stars | Watchers | Updated |
 | --- | --- | --- | --- | --- | --- |
 | [**api-test-pilot**](https://github.com/pankajkumar-codes/api-test-pilot) | Agent Skill that plans, generates and runs API tests (functional, security, load, chaos) for REST and GraphQL. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![agent-skills](https://img.shields.io/badge/agent--skills-37474F?style=flat-square) ![api-testing](https://img.shields.io/badge/api--testing-37474F?style=flat-square) ![claude](https://img.shields.io/badge/claude-37474F?style=flat-square) ![claude-code](https://img.shields.io/badge/claude--code-37474F?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/api-test-pilot?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/api-test-pilot?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 04 Dec 2026 |
-| [**india-civ**](https://github.com/pankajkumar-codes/india-civ) | An original Civilization-style hex map of India: terrain, cities, economy, empires and culture | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/india-civ?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/india-civ?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 02 Dec 2026 |
+| [**india-civ**](https://github.com/pankajkumar-codes/india-civ) | An original Civilization-style hex map of India: terrain, cities, economy, empires and culture | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/india-civ?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/india-civ?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 08 Dec 2026 |
 | [**holi-flow**](https://github.com/pankajkumar-codes/holi-flow) | Holi Flow: a colour-pouring pixel puzzle game (web) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) | ![stars](https://img.shields.io/github/stars/pankajkumar-codes/holi-flow?style=flat-square&label=%E2%98%85&color=37BCF6) | ![watchers](https://img.shields.io/github/watchers/pankajkumar-codes/holi-flow?style=flat-square&label=%F0%9F%91%81&color=37BCF6) | 07 Dec 2026 |
 <!--PROJECTS:END-->
 
 ## Recent activity
 
 <!--ACTIVITY:START-->
-- Opened 1 pull request in [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>08 Dec 2026</sub>
-- Pushed code to [holi-flow](https://github.com/pankajkumar-codes/holi-flow) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
-- Opened 9 pull requests in [holi-flow](https://github.com/pankajkumar-codes/holi-flow) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
-- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>07 Dec 2026</sub>
+- Pushed code to [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>09 Dec 2026</sub>
+- Opened 7 pull requests in [distributor-saas](https://github.com/pankajkumar-codes/distributor-saas) &nbsp;·&nbsp; <sub>09 Dec 2026</sub>
+- Pushed code to [india-civ](https://github.com/pankajkumar-codes/india-civ) &nbsp;·&nbsp; <sub>08 Dec 2026</sub>
 <!--ACTIVITY:END-->
 
 ## Experience
